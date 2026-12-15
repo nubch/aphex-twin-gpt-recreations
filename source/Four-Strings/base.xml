@@ -1,0 +1,466 @@
+<RenoiseSong doc_version="66">
+  <GlobalSongData>
+    <BeatsPerMin>194</BeatsPerMin>
+    <LinesPerBeat>8</LinesPerBeat>
+    <TicksPerLine>12</TicksPerLine>
+    <SignatureNumerator>4</SignatureNumerator>
+    <SignatureDenominator>4</SignatureDenominator>
+    <MetronomeBeatsPerBar>4</MetronomeBeatsPerBar>
+    <MetronomeLinesPerBeat>0</MetronomeLinesPerBeat>
+    <ShuffleIsActive>false</ShuffleIsActive>
+    <ShuffleAmounts>
+      <ShuffleAmount>0</ShuffleAmount>
+      <ShuffleAmount>0</ShuffleAmount>
+      <ShuffleAmount>0</ShuffleAmount>
+      <ShuffleAmount>0</ShuffleAmount>
+    </ShuffleAmounts>
+    <Octave>3</Octave>
+    <LoopCoeff>4</LoopCoeff>
+    <SongName>Init</SongName>
+    <Artist>dtmki</Artist>
+    <SongComments>
+      </SongComments>
+    <ShowSongCommentsAfterLoading>false</ShowSongCommentsAfterLoading>
+    <ShowUsedAutomationsOnly>false</ShowUsedAutomationsOnly>
+    <FollowAutomations>true</FollowAutomations>
+    <SampleOffsetCompatibilityMode>false</SampleOffsetCompatibilityMode>
+    <PitchEffectsCompatibilityMode>false</PitchEffectsCompatibilityMode>
+    <GlobalTrackHeadroom>0.53</GlobalTrackHeadroom>
+    <PlaybackEngineVersion>4</PlaybackEngineVersion>
+    <RenderSelectionNameCounter>0</RenderSelectionNameCounter>
+    <RecordSampleNameCounter>0</RecordSampleNameCounter>
+    <NewSampleNameCounter>0</NewSampleNameCounter>
+  </GlobalSongData>
+  <RecordManager>
+    <LinkedTrackIndex>-1</LinkedTrackIndex>
+  </RecordManager>
+  <Instruments>
+    <Instrument>
+      <SelectedPresetName>Init</SelectedPresetName>
+      <SelectedPresetIsModified>true</SelectedPresetIsModified>
+      <Name>Init</Name>
+      <CopyIntoNewSampleNameCounter>0</CopyIntoNewSampleNameCounter>
+      <CopyIntoNewInstrumentNameCounter>0</CopyIntoNewInstrumentNameCounter>
+      <GlobalProperties>
+        <Macro0>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 1</Name>
+        </Macro0>
+        <Macro1>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 2</Name>
+        </Macro1>
+        <Macro2>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 3</Name>
+        </Macro2>
+        <Macro3>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 4</Name>
+        </Macro3>
+        <Macro4>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 5</Name>
+        </Macro4>
+        <Macro5>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 6</Name>
+        </Macro5>
+        <Macro6>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 7</Name>
+        </Macro6>
+        <Macro7>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+          <Name>Macro 8</Name>
+        </Macro7>
+        <PitchbendMacro>
+          <Value>50</Value>
+          <Visualization>Device only</Visualization>
+        </PitchbendMacro>
+        <ModulationWheelMacro>
+          <Value>0.0</Value>
+          <Visualization>Device only</Visualization>
+        </ModulationWheelMacro>
+        <ChannelPressureMacro>
+          <Value>0.0</Value>
+          <Visualization>Device only</Visualization>
+        </ChannelPressureMacro>
+        <MacrosVisible>false</MacrosVisible>
+        <Volume>1.0</Volume>
+        <Transpose>0</Transpose>
+        <Scale>None</Scale>
+        <ScaleKey>C</ScaleKey>
+        <Quantize>None</Quantize>
+        <Monophonic>false</Monophonic>
+        <MonophonicGlide>0</MonophonicGlide>
+        <ShowCommentsAfterLoading>false</ShowCommentsAfterLoading>
+        <BeatsPerMin>173</BeatsPerMin>
+      </GlobalProperties>
+      <MidiInputProperties>
+        <Channel>-1</Channel>
+        <NoteRangeStart>0</NoteRangeStart>
+        <NoteRangeEnd>119</NoteRangeEnd>
+        <AssignedTrack>-1</AssignedTrack>
+      </MidiInputProperties>
+      <PhraseGenerator>
+        <PlaybackSync>false</PlaybackSync>
+        <PlaybackMode>Selective</PlaybackMode>
+        <SelectedPhraseIndex>-1</SelectedPhraseIndex>
+        <PhraseMap>
+          <SelectedMappingIndex>-1</SelectedMappingIndex>
+        </PhraseMap>
+      </PhraseGenerator>
+      <SampleGenerator>
+        <Samples>
+          <Sample>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <Name>Init</Name>
+            <Volume>1.0</Volume>
+            <Panning>0.5</Panning>
+            <Transpose>0</Transpose>
+            <Finetune>0</Finetune>
+            <BeatSyncIsActive>false</BeatSyncIsActive>
+            <BeatSyncMode>Repitch</BeatSyncMode>
+            <BeatSyncLines>16</BeatSyncLines>
+            <OneShotTrigger>false</OneShotTrigger>
+            <NewNoteAction>None</NewNoteAction>
+            <Oversample>false</Oversample>
+            <InterpolationMode>Cubic</InterpolationMode>
+            <AutoSeek>false</AutoSeek>
+            <AutoFade>false</AutoFade>
+            <LoopMode>Off</LoopMode>
+            <LoopRelease>false</LoopRelease>
+            <LoopStart>0</LoopStart>
+            <LoopEnd>3087</LoopEnd>
+            <SingleSliceTriggerEnabled>true</SingleSliceTriggerEnabled>
+            <IsAlias>false</IsAlias>
+            <MuteGroupIndex>-1</MuteGroupIndex>
+            <ModulationSetIndex>-1</ModulationSetIndex>
+            <DeviceChainIndex>-1</DeviceChainIndex>
+            <Mapping>
+              <Layer>Note-On Layer</Layer>
+              <BaseNote>48</BaseNote>
+              <NoteStart>0</NoteStart>
+              <NoteEnd>119</NoteEnd>
+              <MapKeyToPitch>true</MapKeyToPitch>
+              <VelocityStart>0</VelocityStart>
+              <VelocityEnd>127</VelocityEnd>
+              <MapVelocityToVolume>true</MapVelocityToVolume>
+            </Mapping>
+            <DisplayStart>0</DisplayStart>
+            <DisplayLength>3087</DisplayLength>
+            <SelectionRangeStart>-1</SelectionRangeStart>
+            <SelectionRangeEnd>-1</SelectionRangeEnd>
+            <SelectedChannel>L+R</SelectedChannel>
+            <VZoomFactor>1.0</VZoomFactor>
+          </Sample>
+        </Samples>
+        <SelectedSampleIndex>0</SelectedSampleIndex>
+        <ModulationSets>
+          <ModulationSet>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <Devices>
+              <SampleMixerModulationDevice type="SampleMixerModulationDevice">
+                <IsActive>
+                  <Value>1.0</Value>
+                  <Visualization>Device only</Visualization>
+                </IsActive>
+                <Volume>
+                  <Value>1.0</Value>
+                  <Visualization>Device only</Visualization>
+                </Volume>
+                <Panning>
+                  <Value>0.0</Value>
+                  <Visualization>Device only</Visualization>
+                </Panning>
+                <Pitch>
+                  <Value>0.0</Value>
+                  <Visualization>Device only</Visualization>
+                </Pitch>
+                <PitchModulationRange>12</PitchModulationRange>
+                <Cutoff>
+                  <Value>63.5</Value>
+                  <Visualization>Device only</Visualization>
+                </Cutoff>
+                <Resonance>
+                  <Value>63.5</Value>
+                  <Visualization>Device only</Visualization>
+                </Resonance>
+                <Drive>
+                  <Value>0.0</Value>
+                  <Visualization>Device only</Visualization>
+                </Drive>
+              </SampleMixerModulationDevice>
+            </Devices>
+            <Name>Set 01</Name>
+            <FilterType>0</FilterType>
+            <FilterBankVersion>2</FilterBankVersion>
+          </ModulationSet>
+        </ModulationSets>
+        <SelectedModulationSetIndex>0</SelectedModulationSetIndex>
+        <SelectedDeviceChainIndex>-1</SelectedDeviceChainIndex>
+        <KeyzoneOverlappingMode>Play All</KeyzoneOverlappingMode>
+        <SplitMap>
+          <SelectedPresetName>Init</SelectedPresetName>
+          <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        </SplitMap>
+      </SampleGenerator>
+      <PluginGenerator>
+        <Channel>0</Channel>
+        <Transpose>0</Transpose>
+        <Volume>1.0</Volume>
+        <OutputRoutings>
+          <OutputRouting>
+            <Enabled>true</Enabled>
+            <Name>Bus #01</Name>
+            <MixMode>L+R</MixMode>
+            <AutoAssign>true</AutoAssign>
+            <AssignedTrack>-1</AssignedTrack>
+          </OutputRouting>
+        </OutputRoutings>
+        <MidiOutputRoutingIndex>-1</MidiOutputRoutingIndex>
+        <AutoSuspend>true</AutoSuspend>
+        <AliasInstrumentIndex>-1</AliasInstrumentIndex>
+        <AliasFxIndices>-1,-1</AliasFxIndices>
+      </PluginGenerator>
+      <MidiGenerator>
+        <Channel>0</Channel>
+        <InstrumentType>ext. MIDI</InstrumentType>
+        <Delay>0</Delay>
+        <Program>-1</Program>
+        <Bank>-1</Bank>
+        <BankOrder>MSB, LSB</BankOrder>
+        <Transpose>-12</Transpose>
+        <Length>8000</Length>
+      </MidiGenerator>
+      <ActiveGeneratorTab>Samples</ActiveGeneratorTab>
+    </Instrument>
+    </Instruments>
+  <SelectedInstrumentIndex>0</SelectedInstrumentIndex>
+  <Tracks>
+    <SequencerTrack type="SequencerTrack">
+      <Name>Track</Name>
+      <Color>231,187,120</Color>
+      <ColorBlend>0.25</ColorBlend>
+      <State>Active</State>
+      <Soloed>false</Soloed>
+      <NoteColumnStates>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+      </NoteColumnStates>
+      <NoteColumnNames>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+      </NoteColumnNames>
+      <NumberOfVisibleNoteColumns>1</NumberOfVisibleNoteColumns>
+      <NumberOfVisibleEffectColumns>0</NumberOfVisibleEffectColumns>
+      <VolumeColumnIsVisible>true</VolumeColumnIsVisible>
+      <PanningColumnIsVisible>false</PanningColumnIsVisible>
+      <DelayColumnIsVisible>false</DelayColumnIsVisible>
+      <SampleEffectColumnIsVisible>false</SampleEffectColumnIsVisible>
+      <TrackRouting>0</TrackRouting>
+      <GroupNestingLevel>0</GroupNestingLevel>
+      <TrackDelay>0.0</TrackDelay>
+      <Collapsed>false</Collapsed>
+      <Visible>true</Visible>
+      <FilterDevices>
+        <SelectedPresetIsModified>false</SelectedPresetIsModified>
+        <Devices>
+          <TrackMixerDevice type="TrackMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <Surround>
+              <Value>0.0</Value>
+              <Visualization>Device only</Visualization>
+            </Surround>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+            <SmoothParameterChanges>true</SmoothParameterChanges>
+          </TrackMixerDevice>
+          </Devices>
+      </FilterDevices>
+    </SequencerTrack>
+    <SequencerMasterTrack type="SequencerMasterTrack">
+      <Name>MASTER</Name>
+      <Color>255,255,255</Color>
+      <ColorBlend>0.0</ColorBlend>
+      <State>Active</State>
+      <Soloed>false</Soloed>
+      <NoteColumnStates>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+        <NoteColumnState>Active</NoteColumnState>
+      </NoteColumnStates>
+      <NoteColumnNames>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+        <NoteColumnName/>
+      </NoteColumnNames>
+      <NumberOfVisibleNoteColumns>0</NumberOfVisibleNoteColumns>
+      <NumberOfVisibleEffectColumns>2</NumberOfVisibleEffectColumns>
+      <VolumeColumnIsVisible>false</VolumeColumnIsVisible>
+      <PanningColumnIsVisible>false</PanningColumnIsVisible>
+      <DelayColumnIsVisible>false</DelayColumnIsVisible>
+      <SampleEffectColumnIsVisible>false</SampleEffectColumnIsVisible>
+      <TrackRouting>0</TrackRouting>
+      <GroupNestingLevel>0</GroupNestingLevel>
+      <TrackDelay>0.0</TrackDelay>
+      <Collapsed>false</Collapsed>
+      <Visible>true</Visible>
+      <FilterDevices>
+        <SelectedPresetIsModified>false</SelectedPresetIsModified>
+        <Devices>
+          <MasterTrackMixerDevice type="MasterTrackMixerDevice">
+            <CustomDeviceName>Mixer &amp; Transport</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <Surround>
+              <Value>0.0</Value>
+              <Visualization>Device only</Visualization>
+            </Surround>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+            <SmoothParameterChanges>true</SmoothParameterChanges>
+            <AutoDcCorrection>false</AutoDcCorrection>
+            <SoftClipping>false</SoftClipping>
+            <AutoGain>false</AutoGain>
+            <BpmAutomator>
+              <Value>173</Value>
+              <Visualization>Device only</Visualization>
+            </BpmAutomator>
+            <LpbAutomator>
+              <Value>8</Value>
+              <Visualization>Device only</Visualization>
+            </LpbAutomator>
+            <TplAutomator>
+              <Value>12</Value>
+              <Visualization>Device only</Visualization>
+            </TplAutomator>
+          </MasterTrackMixerDevice>
+        </Devices>
+      </FilterDevices>
+    </SequencerMasterTrack>
+    </Tracks>
+  <SelectedTrackIndex>0</SelectedTrackIndex>
+  <SpectrumTrackDisplayA>-2</SpectrumTrackDisplayA>
+  <SpectrumTrackDisplayB>-1</SpectrumTrackDisplayB>
+  <PatternPool>
+    <HighliteStep>8</HighliteStep>
+    <DefaultPatternLength>64</DefaultPatternLength>
+    <Patterns>
+      </Patterns>
+  </PatternPool>
+  <PatternSequence>
+    <CurrentPosition>0</CurrentPosition>
+    <SequenceEntries>
+      </SequenceEntries>
+    <SequenceSelection>
+      <CursorPos>-1</CursorPos>
+      <RangePos>-1</RangePos>
+    </SequenceSelection>
+    <LoopSelection>
+      <CursorPos>-1</CursorPos>
+      <RangePos>-1</RangePos>
+    </LoopSelection>
+    <PatternNameWidth>106</PatternNameWidth>
+    <PatternMatrixWidth>128</PatternMatrixWidth>
+    <PatternSlotHeight>30</PatternSlotHeight>
+    <PatternSlotWidth>24</PatternSlotWidth>
+    <HighliteStep>0</HighliteStep>
+    <HighliteOffset>0</HighliteOffset>
+    <KeepSequenceSorted>true</KeepSequenceSorted>
+  </PatternSequence>
+  <LastSoloedOutMode>Active</LastSoloedOutMode>
+</RenoiseSong>
