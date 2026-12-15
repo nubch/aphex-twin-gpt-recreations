@@ -8,6 +8,12 @@ My part was to pick the tracks, listen to each version and give feedback. I neve
 
 ## Get the four Renoise projects
 
+**[Download all four Renoise projects (ZIP) via Google Drive](https://drive.google.com/file/d/1YXcmWU9Ca4YYpbBN22t_7cM_4NZovM2A/view?usp=sharing)**
+
+The complete ZIP archive was too large to upload directly to the GitHub repository as a single file, so it is hosted on Google Drive instead. Extract the archive and open the `.xrns` files in [Renoise](https://www.renoise.com/). No Python script is required for this download.
+
+### Alternative: download from GitHub
+
 1. [Download the repository ZIP](https://github.com/nubch/aphex-twin-gpt-recreations/archive/refs/heads/main.zip) and extract it.
 2. Open a terminal in the extracted folder. Run `python3 unpack.py` on macOS or Linux, or `py unpack.py` on Windows.
 3. Open any of the four files in `projects/` with Renoise.
