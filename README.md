@@ -8,17 +8,19 @@ My part was to pick the tracks, listen to each version and give feedback. I neve
 
 ## Get the four Renoise projects
 
-**[Download all four Renoise projects (ZIP) via Google Drive](https://drive.google.com/file/d/1YXcmWU9Ca4YYpbBN22t_7cM_4NZovM2A/view?usp=sharing)**
+**[Download all four Renoise projects (ZIP, 141 MB)](https://github.com/nubch/aphex-twin-gpt-recreations/releases/download/Renoise-Files/Aphex-Twin-Renoise.zip)**
 
-The complete ZIP archive was too large to upload directly to the GitHub repository as a single file, so it is hosted on Google Drive instead. Extract the archive and open the `.xrns` files in [Renoise](https://www.renoise.com/). No Python script is required for this download.
+[GitHub release page](https://github.com/nubch/aphex-twin-gpt-recreations/releases/tag/Renoise-Files) · [Google Drive mirror](https://drive.google.com/file/d/1YXcmWU9Ca4YYpbBN22t_7cM_4NZovM2A/view?usp=sharing)
 
-### Alternative: download from GitHub
+The ZIP archive exceeds GitHub's 100 MiB limit for regular repository files, so it is distributed as a GitHub Release asset instead. Extract the archive and open the `.xrns` files in [Renoise](https://www.renoise.com/). All instruments are embedded. No Python script is required.
+
+### Alternative: reconstruct the projects from the repository
 
 1. [Download the repository ZIP](https://github.com/nubch/aphex-twin-gpt-recreations/archive/refs/heads/main.zip) and extract it.
 2. Open a terminal in the extracted folder. Run `python3 unpack.py` on macOS or Linux, or `py unpack.py` on Windows.
 3. Open any of the four files in `projects/` with Renoise.
 
-The songs are stored in parts under `data/`. The script runs offline with standard Python 3, verifies each SHA-256 checksum and preserves existing edits. All instruments are embedded.
+The songs are stored in parts under `data/`. The script runs offline with standard Python 3, verifies each SHA-256 checksum and preserves existing edits.
 
 ## Listening guide
 
