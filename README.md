@@ -14,14 +14,6 @@ My part was to pick the tracks, listen to each version and give feedback. I neve
 
 The ZIP archive exceeds GitHub's 100 MiB limit for regular repository files, so it is distributed as a GitHub Release asset instead. Extract the archive and open the `.xrns` files in [Renoise](https://www.renoise.com/). All instruments are embedded. No Python script is required.
 
-### Alternative: reconstruct the projects from the repository
-
-1. [Download the repository ZIP](https://github.com/nubch/aphex-twin-gpt-recreations/archive/refs/heads/main.zip) and extract it.
-2. Open a terminal in the extracted folder. Run `python3 unpack.py` on macOS or Linux, or `py unpack.py` on Windows.
-3. Open any of the four files in `projects/` with Renoise.
-
-The songs are stored in parts under `data/`. The script runs offline with standard Python 3, verifies each SHA-256 checksum and preserves existing edits.
-
 ## Listening guide
 
 | Video | Track | What to listen for |
@@ -57,7 +49,7 @@ The result has **24 tracks, 103 samples and 872 note events**. The project was r
 
 ## Projects and source code
 
-The recordings were made with Renoise 3.5.5 on Linux. See [source](source/) for the synthesis code, scores and build instructions. The build notes are in German. Rebuilding the strings from source requires the CC0 samples listed in [recordings.tsv](source/Four-Strings/recordings.tsv). Run `python download_bank.py` in that folder to fetch them.
+The recordings were made with Renoise 3.5.5 on Linux. See [source](source/) for the synthesis code, scores and build instructions. The build notes are in German. Rebuilding the strings from source requires the CC0 samples listed in [recordings.tsv](source/Four-Strings/recordings.tsv).
 
 | Project file | Track |
 | --- | --- |
